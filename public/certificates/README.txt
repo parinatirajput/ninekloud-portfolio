@@ -1,6 +1,15 @@
-Certification badge image files:
-badge-aws.png   - AWS Certified Solutions Architect Associate badge
-badge-cka.png   - Certified Kubernetes Administrator badge
-badge-rhcsa.png - Red Hat Certified System Administrator badge
+Portfolio certificate images
 
-These are the original badge images supplied by the user.
+Copy the certificates/ folder into frontend/public/ so the final paths are:
+
+frontend/public/certificates/cka.png
+frontend/public/certificates/aws-saa.png
+frontend/public/certificates/rhcsa.png
+frontend/public/certificates/jenkins.png
+
+Included in this ZIP:
+- cka.png: converted from your uploaded CKA certificate PDF
+- aws-saa.png: converted from your uploaded AWS SAA certificate PDF
+- rhcsa.png: converted from your uploaded RHCSA certificate image
+
+Jenkins certificate image was not present in the uploaded files, so it is not included. Add it later as jenkins.png.
