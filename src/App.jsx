@@ -126,18 +126,18 @@ const experience = [
       "Implemented monitoring with Grafana and CloudWatch and troubleshot Linux networking, DNS, VLANs and NIC bonding."
     ]
   },
-  {
+  {           
     date: "Dec 2021 – Jan 2022",
     role: "RHCE Training Intern",
     company: "IPSR Solutions Ltd.",
     location: "Kottayam",
-    details: [
+    details: [        
       "Created Ansible playbooks and roles to automate user provisioning, package management and system updates.",
       "Worked with variables, templates, loops, handlers and task control."
-    ]
-  },
+    ]               
+  }, 
   {
-    date: "Mar 2021 – Aug 2021",
+    date: "Mar 2021 – Sep 2021",
     role: "DevOps Intern",
     company: "LinuxWorld Informatics Pvt. Ltd.",
     location: "Jaipur",
@@ -145,6 +145,7 @@ const experience = [
       "Worked on a vehicle number plate recognition application using web technologies and RTO API integration."
     ]
   }
+    
 ];
 
 const filters = ["All", "Cloud & DevOps", "Automation", "AI & Computer Vision"];
@@ -318,7 +319,7 @@ function App() {
             </div>
             <div className="hero-meta">
               <span><MapPin size={16} /> {profile.location}</span>
-              <span><BriefcaseBusiness size={16} /> 3.5+ years experience</span>
+              <span><BriefcaseBusiness size={16} /> 4 years experience</span>
             </div>
           </div>
            
@@ -355,7 +356,7 @@ function App() {
 automate operations to create scalable, efficient systems.
   </p>
 	      <p>
-                With 3.5+ years of experience, I've worked across Linux
+                With 4 years of experience, I've worked across Linux
                 administration, AWS, infrastructure as code, CI/CD, container
                 orchestration and monitoring. I enjoy solving operational
                 challenges and building systems that make engineering teams
@@ -367,8 +368,8 @@ automate operations to create scalable, efficient systems.
             </Reveal>
             <div className="stats-grid">
               {[
- 		 [80, "+", "Servers automated", Server],
-		 [250, "+", "Servers networking", Network],
+ 		 [350, "+", "Servers automated", Server],
+		 [300, "+", "Servers networking", Network],
   		 [50, "+", "Servers backed up", Database],
  		 [85, "%", "Provisioning automated", Zap]
 	      ].map(([value,suffix, label, Icon], index) => (
